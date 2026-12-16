@@ -22,14 +22,6 @@ THEMES = {
         "grad_start": "#eaf3de",
         "grad_end": "#5dcaa5",
     },
-    "light": {
-        "bg": "#a7b68b",
-        "grid": "#93ad76",
-        "axis": "#75925a",
-        "text": "#3d4a30",
-        "grad_start": "#25301e",
-        "grad_end": "#4a6636",
-    },
 }
 
 QUERY = """
